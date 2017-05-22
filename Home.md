@@ -11,8 +11,8 @@
 - Cách làm chi tiết
   + Tạo role `Truong_Phong_r`</br>
 
-`create role Truong_Phong_r;`
+> `create role Truong_Phong_r;`
   + Grant insert, update trên bảng `Du An` cho role.
 
-`grant insert, update on DuAn to Truong_Phong_r;`
-  + Cấp role ``Truong_Phong_r`` co các trưởng phòng bằng hàm ``GrantRoleToTruongPhong`` (file script)
+> `grant insert, update on DuAn to Truong_Phong_r;`
+ + Cấp role ``Truong_Phong_r`` co các trưởng phòng bằng hàm ``GrantRoleToTruongPhong`` (file script)
