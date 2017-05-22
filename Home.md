@@ -76,3 +76,5 @@
     + Grant select trên view `nhan_vien_1a_v` cho role này
       > `grant select on nhan_vien_1a_v to Nhan_Vien_1a_r;`
     + Grant role vừa tạo cho các nhân viên
+#### #Yêu cầu 8
+##### Trưởng phòng chỉ được phép đọc thông tin chi tiêu của dự án trong phòng ban mìnhquản lý. Với những dự án không thuộc phòng ban của mình, các trưởng phòng được phép xem thông tin chi tiêu nhưng không được phép xem số tiền cụ thể (VPD)
