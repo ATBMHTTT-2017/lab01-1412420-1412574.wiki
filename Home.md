@@ -9,4 +9,4 @@
 ###### Giải thích
 - Ý tưởng: do yêu cầu là DAO, nên đơn giản ta chỉ cần tạo view, cấp quyền insert, update trên bảng `Dự án` cho view đó. Sau đó grant view cho các trưởng phòng
 - Cách làm chi tiết
-   + T
+  + T
