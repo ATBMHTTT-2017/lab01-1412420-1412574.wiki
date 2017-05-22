@@ -7,6 +7,10 @@
 #### Yêu cầu 3 
 ###### Chỉ trưởng phòng được phép cập nhật và thêm thông tin vào dự án (DAC)
 ###### Giải thích
-- Ý tưởng: do yêu cầu là DAO, nên đơn giản ta chỉ cần tạo view, cấp quyền insert, update trên bảng `Dự án` cho view đó. Sau đó grant view cho các trưởng phòng
+- Ý tưởng: do yêu cầu là DAO, nên đơn giản ta chỉ cần tạo role, cấp quyền insert, update trên bảng `Dự án` cho role đó. Sau đó grant role cho các nhân viên là trưởng phòng
 - Cách làm chi tiết
- + T
+  + Tạo role `Truong_Phong_r`
+`create role Truong_Phong_r;`
+  + Grant insert, update trên bảng `Du An` cho role.
+`grant insert, update on DuAn to Truong_Phong_r;`
+  + Cấp role ``Truong_Phong_r`` co các trưởng phòng bằng hàm ``GrantRoleToTruongPhong`` (file script)
