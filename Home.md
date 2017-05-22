@@ -22,9 +22,9 @@
 - Ý tưởng: yêu cầu là DAC, với các thuộc tính cross table, nên ta sẽ tạo view đúng với các yêu cầu select, sau đó tạo role và cấp cho role đó quyền select trên view vừa tạo. Sau cùng chỉ cần grant role đó cho user giám đốc
 - Cách làm chi tiết:
   + Tạo view `DuAn_View_1a`
-  > `create or replace view DuAn_View_1a
-as
-  select d.MaDA, d.TenDA, d.KinhPhi, p.TenPhong PHONGCHUTRI, cn.TenCN CHINHANHCHUTRI, nv.HoTen TRUONGDUAN, ct.SoTien TONGCHI
+  > `create or replace view DuAn_View_1a`
+`as`
+  `select d.MaDA, d.TenDA, d.KinhPhi, p.TenPhong PHONGCHUTRI, cn.TenCN CHINHANHCHUTRI, nv.HoTen TRUONGDUAN, ct.SoTien TONGCHI
     from DuAn d
       join PhongBan p on p.MaPhong = d.PhongChuTri
         join ChiNhanh cn on cn.MaCN = p.ChiNhanh
